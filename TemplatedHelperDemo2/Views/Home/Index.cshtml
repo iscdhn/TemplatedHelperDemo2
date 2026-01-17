@@ -1,0 +1,45 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+@model Student
+<div class="text-center">
+    <h1 class="display-4">Welcome to Student Management System</h1>
+</div>
+<div class="container">
+    <div class="row">
+        <div class="col bg-info p-5">
+            @using (Html.BeginForm("Index", "Home"))
+            {
+                <div class="mt-2">
+                    @Html.DisplayNameFor(x=>x.Roll)
+                </div>
+                <div class="mt-2">
+                    @Html.EditorFor(x=>x.Roll, new { htmlAttributes = new { @class = "form-control" } })
+                </div>
+                <div class="mt-2">
+                    @Html.DisplayNameFor(x=>x.Name)
+                </div>
+                <div class="mt-2">
+                    @Html.EditorFor(x => x.Name, new { htmlAttributes = new { @class = "form-control" } })
+                </div>
+
+                <div class="mt-2">
+                    @Html.DisplayNameFor(x => x.DOB)
+                </div>
+                <div class="mt-2">
+                    @Html.EditorFor(x => x.DOB, new { htmlAttributes = new { @class = "form-control" } })
+                </div>
+                <div class="mt-2">
+                    @Html.DisplayNameFor(x => x.IsDisable)
+                </div>
+                <div class="mt-2">
+                    @Html.EditorFor(x => x.IsDisable, new { htmlAttributes = new { @class = "form-check-input" } })
+                </div>
+                <div class="mt-2">
+                    <input type="submit" class="btn btn-success" value="Sumit" />
+                </div>
+            }
+
+        </div>
+    </div>
+</div>
